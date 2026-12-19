@@ -7,8 +7,8 @@ class Audiotail < Formula
   head "https://github.com/malleroid/audiotail.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/malleroid/homebrew-tap/releases/download/audiotail-0.1.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "6dcb7c56e67ab3e8f76d21a2419f77c53c1c8593fe104c3931185d896f206f9c"
+    root_url "https://github.com/malleroid/homebrew-tap/releases/download/audiotail-0.1.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "7e283a47a4cc879c2cd543302edb2adf5d837fad679e98e5eea4058904e0bcbd"
   end
 
   depends_on "rust" => :build
