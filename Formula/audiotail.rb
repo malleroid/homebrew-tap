@@ -6,6 +6,11 @@ class Audiotail < Formula
   license "MIT"
   head "https://github.com/malleroid/audiotail.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/malleroid/homebrew-tap/releases/download/audiotail-0.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "6dcb7c56e67ab3e8f76d21a2419f77c53c1c8593fe104c3931185d896f206f9c"
+  end
+
   depends_on "rust" => :build
   depends_on macos: :sonoma
 
