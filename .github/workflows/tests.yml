@@ -42,6 +42,7 @@ jobs:
       - run: brew test-bot --only-setup
 
       - run: brew test-bot --only-tap-syntax
+        if: matrix.os == 'macos-15'
 
       - run: brew test-bot --only-packages-detect
         id: packages-detect
