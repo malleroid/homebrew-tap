@@ -8,8 +8,8 @@ brew install malleroid/tap/audiotail
 
 Or `brew tap malleroid/tap` and then `brew install audiotail`.
 
-Bottles are built for macOS 15 (Sequoia) and later, on Apple Silicon and Intel.
-On macOS 14 (Sonoma), Homebrew builds audiotail from source.
+Bottles are built for Apple Silicon on macOS 15 (Sequoia) and later.
+On macOS 14 (Sonoma) and on Intel Macs, Homebrew builds audiotail from source.
 
 ## Formulae
 
