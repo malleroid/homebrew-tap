@@ -1,8 +1,8 @@
 class Audiotail < Formula
   desc "Stream the audio of selected macOS apps to stdout as PCM"
   homepage "https://github.com/malleroid/audiotail"
-  url "https://github.com/malleroid/audiotail/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "54b84c887cb319e0a84a4d6471c53e5aba002648dac388045d8266cde1af0576"
+  url "https://github.com/malleroid/audiotail/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "aa7e312b90d389f3476a27d2f0cfc799d829e2f5168e6fe4192ecfc892fc183c"
   license "MIT"
   head "https://github.com/malleroid/audiotail.git", branch: "main"
 
